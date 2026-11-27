@@ -60,9 +60,9 @@ How well do the required/preferred skills align with the candidate's capabilitie
 | 40-59 | Partial match, significant upskilling needed |
 | 0-39 | Fundamental mismatch |
 
-**Strong match areas:** [YOUR_PRIMARY_SKILLS]
-**Moderate match areas:** [YOUR_SECONDARY_SKILLS]
-**Weak match areas:** [SKILLS_YOU_LACK]
+**Strong match areas:** qualitative research (field observation, interviews, focus groups), desk research and literature review, synthesis and report/knowledge-product writing, editorial leadership, food culture and gastronomy tourism knowledge, stakeholder interviewing
+**Moderate match areas:** policy-relevant analysis and communication, SWOT and classification/methodology design, brand and communication planning, project coordination, media production (scriptwriting, video)
+**Weak match areas:** quantitative/statistical analysis (Stata, R, SPSS, survey econometrics), qualitative analysis software (NVivo, Atlas.ti), GIS, formal agronomy/nutrition/economics training, peer-reviewed publishing, grant writing
 
 ### 2. Experience Match (0-100)
 Does work history align with what they're looking for? Match on the function and nature of the work performed, not the literal job title - a "Data Consultant" and a "Data Scientist" role can be functionally identical.
@@ -74,9 +74,9 @@ Does work history align with what they're looking for? Match on the function and
 | 40-59 | Adjacent experience, would need to make the case |
 | 0-39 | Unrelated experience |
 
-**Strong:** [YOUR_DIRECT_EXPERIENCE_DOMAINS]
-**Moderate:** [YOUR_ADJACENT_EXPERIENCE]
-**Entry-level:** [ROLES_WITH_LIMITED_EXPERIENCE]
+**Strong:** culinary/gastronomy research and publications, food media and journalism, editorial and knowledge-product leadership, tourism and creative-economy projects with Jakarta government
+**Moderate:** policy research and analysis (via government-setting editorial work), research communications, brand analysis
+**Entry-level:** food systems / food security / agricultural research, development-sector programme roles, formal policy analyst roles
 
 ### 3. Behavioral/Culture Fit (0-100)
 Does the role and company culture match the behavioral profile?
@@ -91,10 +91,10 @@ Does the role and company culture match the behavioral profile?
 **Red flags to research:** Department disorganization, work dominated by maintenance over development, poor chemistry with leadership, culture mismatches. Check reviews, media coverage, LinkedIn connections, and network contacts for insider perspective.
 
 ### 4. Location & Logistics (Pass/Fail + Notes)
-- Within commute range: PASS
-- Remote with occasional office: PASS
-- Requires relocation: FAIL (deal-breaker)
-- Frequent international travel: FLAG (discuss with user)
+- Bandung or remote: PASS
+- Jakarta or elsewhere in Indonesia (relocation): PASS
+- Abroad (relocation): PASS if the Eligibility Gate passes (candidate is an Indonesian citizen; needs visa sponsorship or an explicit welcome for international applicants)
+- Frequent international travel: PASS (note it)
 
 ### 5. Career Alignment & Motivation (0-100)
 Does this role advance career goals and contain tasks that energize?
@@ -107,19 +107,19 @@ Does this role advance career goals and contain tasks that energize?
 | 0-39 | Dead end or backwards step |
 
 **Career goals:**
-- [YOUR_CAREER_GOAL_1]
-- [YOUR_CAREER_GOAL_2]
-- [YOUR_CAREER_GOAL_3]
+- Move from food media into applied food systems research (food culture, local food practices, livelihoods)
+- Build methodological rigour and policy-relevant analysis capacity
+- Strengthen a profile for a postgraduate scholarship programme (research roles at FAO, CSIS, Bappenas, Food Tank or tourism/creative-economy agencies count strongly)
 
 **Motivation filter:** Evaluate not just whether you *can* do the tasks, but whether the tasks will *energize* you. Consider:
-- Tasks that energize: [YOUR_ENERGIZING_TASKS]
-- Tasks that drain: [YOUR_DRAINING_TASKS]
+- Tasks that energize: deep research, field observation, interviews, designing methodologies, synthesizing findings into publications, leading a team toward a clear output
+- Tasks that drain: heavy administration and scheduling, chronic crisis/firefighting, open-ended work with no clear direction or hours, pure sales or networking
 - Non-task factors: leadership style, department culture, company values, degree of autonomy
 
 **Life situation alignment:** Consider personal constraints:
-- **Security**: [YOUR_FINANCIAL_SITUATION_CONTEXT]
-- **Flexibility**: [YOUR_SCHEDULE_CONSTRAINTS]
-- **Professional development**: [YOUR_GROWTH_PRIORITIES]
+- **Security**: currently freelancing; salary range IDR 11,000,000-16,000,000 per month (or equivalent abroad). Below IDR 11,000,000 is a deal-breaker, as is unpaid work
+- **Flexibility**: wants defined working hours. So-called "flexible working time" that in practice means no fixed hours / always on call is a deal-breaker. Remote work is welcome
+- **Professional development**: regular training/classes and regular performance evaluation; roles that support a later scholarship or postgraduate study
 
 ### 6. Salary Benchmark (Optional)
 

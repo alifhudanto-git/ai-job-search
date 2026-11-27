@@ -4,70 +4,138 @@ framework_version: 1.1.1
 
 # Candidate Profile
 
-<!-- SETUP: This file is populated by running /setup -->
-<!-- After running /setup, all sections will be filled with your actual information -->
-
 ## Identity
-- **Name:** [YOUR_NAME]
-- **Location:** [YOUR_ADDRESS]
-- **Phone:** [YOUR_PHONE]
-- **Email:** [YOUR_EMAIL]
-- **LinkedIn:** [YOUR_LINKEDIN_URL]
-- **GitHub:** [YOUR_GITHUB_URL]
-- **Status:** [YOUR_EMPLOYMENT_STATUS]
-- **Constraints:** [YOUR_COMMUTE_OR_LOCATION_CONSTRAINTS]
+- **Name:** Muhammad Alif Hudanto
+- **Location:** Bandung, Indonesia
+- **Phone:** +6285703201229
+- **Email:** alif.hudanto@gmail.com
+- **LinkedIn:** https://www.linkedin.com/in/alifhudanto
+- **GitHub:** none
+- **Status:** Freelancing (since the Wonderful Indonesia Gastronomy project ended, Oct 2026)
+- **Constraints:** Based in Bandung. Open to remote work and to relocating, including abroad. Indonesian citizen, so roles abroad need a work visa or sponsorship (see Eligibility Gate in `04-job-evaluation.md`).
 
 ### Languages
-<!-- Every language you can work in professionally, with your honest level. Used by the
-Language Gate in 04-job-evaluation.md and by job-scraper/search-queries.md's query-language
-generation. Omit any language you don't actually work in - an undeclared language is treated as
-a hard no, not a gap to smooth over. -->
 
 | Language | Level | Notes |
 |----------|-------|-------|
-| [LANGUAGE] | [LEVEL, e.g. "Native" / "C2" / "B1/B2 (conversational)"] | [optional] |
+| Indonesian | Native | |
+| English | Professional working proficiency | IELTS CBT 7.5 |
+| Arabic | Level to be confirmed | Ask the candidate before relying on Arabic for any posting |
 
 ## Education
 
 | Degree | Period | Institution | Key Topics |
 |--------|--------|-------------|------------|
-| [DEGREE] | [YEARS] | [INSTITUTION] | [TOPICS] |
+| BA in Communication (GPA 3.65) | Graduated Feb 2016 | Padjadjaran University, Sumedang, Indonesia | Communication |
+
+**Planned:** aims to pursue a postgraduate degree via a scholarship programme (direction: food systems research).
 
 ## Professional Experience
 
-### [JOB_TITLE] - [COMPANY] ([START] - [END])
-[LOCATION]
-- [RESPONSIBILITY_OR_ACHIEVEMENT_1]
-- [RESPONSIBILITY_OR_ACHIEVEMENT_2]
-- [RESPONSIBILITY_OR_ACHIEVEMENT_3]
+### Publication (Guide Book) Division Head - Wonderful Indonesia Gastronomy (Mar 2026 - Oct 2026)
+Jakarta, Indonesia - project-based
+- Published 2 guide books: Gourmet Guide and Local Eateries Guide
+- Developed the curatorial methodology for both publications alongside the Project Director and Vice Project Director
+- Developed the methodology corridor defining Street Food and other dining-establishment classifications for the Local Eateries Guide
+- Organised end-to-end production of both publications: initial draft, curatorial methodology, design, proofreading, final printing
 
-<!-- Add more roles as needed -->
+### Brand Analyst - Work by W (Apr 2025 - Dec 2025)
+Jakarta, Indonesia
+- Conducted structured research and synthesized insights to support internal brand alignment and communication planning
+- Developed brand guidelines and supported implementation to keep messaging and identity consistent across materials
+- Assisted senior leadership in coordinating and executing brand-related initiatives
+
+### Researcher (Project-Based) - Media Kulinari Indonesia (Nov 2024 - Dec 2024)
+Jakarta, Indonesia
+- Conducted research for "Pengembangan Jakarta Sebagai Kota Kreatif Berbasis Kuliner" (Developing Jakarta as a Culinary-Led Creative City), published by Disparekraf Jakarta
+- Reviewed annual tourism-sector reports from global cities, including Indonesia, and drew key takeaways for the Indonesian context
+- Reviewed scientific and institutional literature on planning, implementing and evaluating gastronomy tourism (incl. Boston Consulting Group, Failte Ireland)
+- Field observations in Blok M, Kota Tua, Glodok, Condet and Muara Karang on accessibility, culinary diversity and population profile
+- Assessed gastronomy-tourism potential of each area with SWOT analysis
+- Ran a focus group discussion with F&B experts and related governing bodies
+
+### Talkshow Senior Creative - SEA Today (Aug 2023 - Feb 2024)
+Jakarta, Indonesia
+- Conceptualized and executed the "Buddy Talk" talkshow (politics, culture, music); viewership up 20% within 6 months. Episode example: interview with Bambang Susantono, former Head of the Nusantara Capital City Authority
+- Collaborated with producers and broadcast directors on performance and game segments
+- Directed hosts and guests during the programme
+- Managed Buddy Talk social media (captions, clip curation); awareness up ~10%, mainly Instagram
+
+### Food Show Senior Creative - SEA Today (Dec 2021 - Jul 2023)
+Jakarta, Indonesia
+- Conceptualized and developed content for a TV food semi-documentary: scriptwriting, camera treatment, interview planning; ten-fold growth in viewer engagement within a year of airing
+
+### Morning Show Creative - SEA Today (Mar 2021 - Nov 2021)
+Jakarta, Indonesia
+- Conceptualized and executed creative ideas for the 3-hour SEA Morning Show, including research and scriptwriting
+- Worked with producers and broadcast directors on studio creative mood; directed hosts on stage
+
+### Editor in Chief - Work by W (Jan 2021 - Jan 2023)
+Jakarta, Indonesia
+- Published 5 editions of a quarterly magazine
+- Led curation and synthesis of internal knowledge products on infrastructure financing, institutional roles and development priorities within a government setting
+- Desk research and 25 stakeholder interviews informing analytical articles, special interviews and thematic features on policy and financing mechanisms
+- Designed editorial frameworks turning diverse inputs into coherent, policy-relevant narratives
+- Managed editorial workflows and coordinated contributors for accuracy, clarity and consistency
+- Improved publication quality and internal readership engagement by ~30%
+
+### Writer (Project-Based) - Department of Tourism and Creative Economy Jakarta (Aug 2022 - Oct 2022)
+Jakarta, Indonesia
+- Researched and interviewed 10 renowned culinary establishments for the "Kuliner Legendaris Jakarta" guide book project
+- Wrote narratives on each restaurant's history and signature dishes; ~20% sales increase per restaurant within a year of the guide's launch
+
+### Researcher & Writer - Feastin.id (Jan 2021 - Nov 2021)
+Jakarta, Indonesia
+- Anonymous visits to 50 noodle joints for the Jakarta Noodle Map project, sampling signature dishes and documenting each location
+- Wrote content on each joint's flavours and dining experience
+
+### Reporter/Creative - Kompas TV (Aug 2017 - Feb 2021)
+Jakarta, Indonesia
+- Developed content concepts for a TV food semi-documentary: scriptwriting, camera treatment, lighting mood, interview coordination; viewer engagement up 20%
 
 ## Independent Projects
-<!-- Projects outside of employment: freelance, open source, personal -->
-- **[PROJECT_NAME]**: [DESCRIPTION]
+- **Freelance work (current)**: freelancing since Oct 2026; details to be added.
 
 ## Technical Skills
 
-### Programming & ML
-- **[LANGUAGE]** ([PROFICIENCY]): [FRAMEWORKS_AND_LIBRARIES]
-- [OTHER_SKILLS]
+### Research & Analysis
+- Qualitative research: field observation, in-depth and stakeholder interviews, focus group discussions
+- Desk research and literature review (scientific articles, institutional and policy reports)
+- SWOT analysis; curatorial / classification methodology design
+- Synthesizing qualitative findings into structured written outputs for institutional audiences
+
+### Writing, Editorial & Media
+- Journalism, feature article writing, food writing, opinion writing
+- Scriptwriting, interview planning, TV programme concept development
+- Editorial framework design, editorial workflow management, publication production end-to-end
+- Brand guidelines and communication planning; social media content
 
 ### Domain Expertise
-- [DOMAIN_1]
-- [DOMAIN_2]
+- Indonesian food culture, local food practices and livelihoods, culinary heritage
+- Gastronomy tourism and culinary-led creative city development
+- Tourism and creative economy (Jakarta government projects)
+- Policy and infrastructure-financing communication within a government setting
 
 ### Software & Tools
-- [TOOL_LIST]
+- Microsoft Office, CapCut, Canva, Adobe Premiere
+
+### Gaps (relevant to target direction)
+- No quantitative/statistical analysis software listed (e.g. Stata, R, SPSS, NVivo)
+- No formal degree in food systems, agriculture, economics or public policy yet
+- No peer-reviewed publications
+
+## Certifications
+- **Culinary Storytelling** - Tempo Institute (2020)
+- **Opinion Writing** - Tempo Institute (2025)
 
 ## Publications
-<!-- List peer-reviewed publications, if any -->
-1. [AUTHOR_LIST] ([YEAR]). [TITLE]. [JOURNAL]. [DOI_LINK]
+<!-- No peer-reviewed publications. Institutional outputs: -->
+- Gourmet Guide and Local Eateries Guide (Wonderful Indonesia Gastronomy, 2026) - Publication Division Head
+- Pengembangan Jakarta Sebagai Kota Kreatif Berbasis Kuliner (Disparekraf Jakarta, 2024) - Researcher
+- Kuliner Legendaris Jakarta guide book (Disparekraf Jakarta, 2022) - Writer
 
 ## Awards
-- [AWARD] - [EVENT] ([YEAR])
+- None listed
 
 ## References
-- [NAME], [TITLE], [COMPANY] ([EMAIL], [PHONE])
-
 More references available upon request.

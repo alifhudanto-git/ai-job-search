@@ -1,6 +1,5 @@
 # Search Queries for Job Scraper
 
-<!-- SETUP: Customize these queries based on your skills, target roles, and location -->
 
 ## Installed portal CLIs (primary for `/scrape`)
 
@@ -12,14 +11,20 @@ The `site:` query templates in this file are the **WebSearch fallback** — for 
 
 ## Search Sites
 
-Primary (your market's job boards - scaffold one with `/add-portal`):
-- **[YOUR_JOB_BOARD]** - your market's largest general job board
-- **linkedin.com/jobs** - LinkedIn job listings (filter: [YOUR_COUNTRY] / [YOUR_CITY]); also covered by the community `linkedin-search` CLI once installed
-- **[YOUR_INDUSTRY_JOB_BOARD]** - a niche/industry board for your field (optional)
-- **[YOUR_ADDITIONAL_JOB_BOARD]** - another major board for your market (optional)
+Primary:
+- **linkedin.com/jobs** - LinkedIn (Indonesia + remote). Community `linkedin-search` CLI available under `portals/global/` in community-portals
+- **id.jobstreet.com** - JobStreet Indonesia (no portal CLI yet; WebSearch fallback)
+- **kalibrr.com** - Kalibrr (no portal CLI yet; WebSearch fallback)
+- **glassdoor.com** - Glassdoor (no portal CLI yet; WebSearch fallback)
+- **id.indeed.com** - Indeed Indonesia (no portal CLI yet; WebSearch fallback)
+- **flexjobs.com** - FlexJobs, remote roles (subscription site; WebSearch fallback)
 
-Secondary (company career pages via Google):
-- Direct Google searches with `site:` filters for known target companies
+Secondary (target organisation career pages):
+- **fao.org/employment** / **jobs.fao.org** - FAO
+- **csis.or.id** - CSIS Indonesia
+- **bappenas.go.id** - Bappenas
+- **foodtank.com** - Food Tank
+- **kemenparekraf.go.id** - Ministry of Tourism and Creative Economy
 
 ## Query Categories
 
@@ -29,91 +34,111 @@ Each priority has two kinds of block. **Plain terms** blocks are what the portal
 
 **Organize by function, not job title.** The same underlying work carries different titles across companies and markets (a "Data Scientist" role at one employer may be posted as "Insights Analyst" or "Data Consultant" at another). Name each priority category after the function it covers, and list several plausible job titles as query variants within that category rather than betting an entire priority tier on one exact title string.
 
-### Priority 1: [YOUR_PRIMARY_ROLE_TYPE]
+### Priority 1: Food systems research (Research Assistant / Research Officer)
 
-These match your strongest and most desired career direction.
+Strongest desired direction: applied research on food culture, food practices and livelihoods.
 
 #### Plain terms (portal CLIs)
 
 ```
-[YOUR_PRIMARY_JOB_TITLE_1]
-[YOUR_PRIMARY_JOB_TITLE_2]
-[YOUR_KEY_SKILL]
+Research Assistant food
+Research Officer food systems
+Qualitative Researcher
+Field Researcher
+Asisten Peneliti
+Peneliti pangan
 ```
 
 #### WebSearch-only (`site:` fallback)
 
 ```
-site:[YOUR_JOB_BOARD] "[YOUR_PRIMARY_JOB_TITLE_1]" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_PRIMARY_JOB_TITLE_2]" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_KEY_SKILL]" [YOUR_CITY]
-site:linkedin.com/jobs "[YOUR_PRIMARY_JOB_TITLE_1]" [YOUR_COUNTRY]
+site:linkedin.com/jobs "Research Assistant" (food OR agriculture OR "food systems") Indonesia
+site:id.jobstreet.com "Research Assistant" OR "Asisten Peneliti"
+site:kalibrr.com "Research" (food OR pangan OR agriculture)
+site:id.indeed.com "Research Officer" Indonesia
+site:jobs.fao.org Indonesia OR "home-based"
+site:linkedin.com/jobs "Research Officer" ("food security" OR nutrition OR "food systems") remote
 ```
 
-### Priority 2: [YOUR_DOMAIN_EXPERTISE]
+### Priority 2: Policy and research analysis (food, agriculture, tourism)
 
-These match your domain expertise.
+Domain-linked analysis roles at think tanks, government planning bodies and development organisations.
 
 #### Plain terms (portal CLIs)
 
 ```
-[YOUR_DOMAIN_KEYWORD_1]
-[YOUR_DOMAIN_KEYWORD_2]
+Policy Analyst food
+Research Analyst agriculture
+Research Analyst tourism
+Analis Kebijakan
+Analis Riset
 ```
 
 #### WebSearch-only (`site:` fallback)
 
 ```
-site:[YOUR_JOB_BOARD] [YOUR_DOMAIN_KEYWORD_1] [YOUR_CITY] OR [YOUR_REGION]
-site:[YOUR_JOB_BOARD] [YOUR_DOMAIN_KEYWORD_2] [YOUR_COUNTRY]
-site:linkedin.com/jobs [YOUR_DOMAIN_KEYWORD_1] [YOUR_CITY] [YOUR_COUNTRY]
+site:linkedin.com/jobs "Policy Analyst" (food OR agriculture OR tourism) Indonesia
+site:id.jobstreet.com "Policy Analyst" OR "Analis Kebijakan"
+site:kalibrr.com "Research Analyst" (tourism OR pariwisata OR agriculture)
+site:csis.or.id career OR vacancy
+site:glassdoor.com "Research Analyst" food Indonesia
 ```
 
-### Priority 3: [YOUR_ADJACENT_ROLE_TYPE]
+### Priority 3: Gastronomy tourism and creative economy
 
-Adjacent roles you could pivot into.
+Consulting and programme roles using direct culinary-tourism experience.
 
 #### Plain terms (portal CLIs)
 
 ```
-[YOUR_ADJACENT_TITLE_1]
-[YOUR_ADJACENT_TITLE_2]
+Gastronomy Tourism Consultant
+Culinary Tourism
+Tourism Consultant
+Konsultan Pariwisata
+Ekonomi Kreatif
 ```
 
 #### WebSearch-only (`site:` fallback)
 
 ```
-site:[YOUR_JOB_BOARD] "[YOUR_ADJACENT_TITLE_1]" [YOUR_KEY_SKILL] [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_ADJACENT_TITLE_2]" [YOUR_KEY_SKILL] [YOUR_CITY]
+site:linkedin.com/jobs ("gastronomy tourism" OR "culinary tourism") consultant
+site:id.jobstreet.com "Konsultan Pariwisata" OR "Tourism Consultant"
+site:kalibrr.com "pariwisata" OR "ekonomi kreatif"
+site:linkedin.com/jobs "creative economy" Indonesia
 ```
 
-### Priority 4: Broader Technical / Consulting
+### Priority 4: Research communications (Content Lead at research institutes)
 
-Wider net for general technical roles.
+Wider net: content, editorial and knowledge-management roles in research, NGO and policy organisations.
 
 #### Plain terms (portal CLIs)
 
 ```
-[YOUR_KEY_SKILL] developer
-technical consultant
+Content Lead research
+Research Communications Officer
+Knowledge Management Officer
+Communications Officer food
+Editor research institute
 ```
 
 #### WebSearch-only (`site:` fallback)
 
 ```
-site:[YOUR_JOB_BOARD] [YOUR_KEY_SKILL] developer [YOUR_CITY]
-site:linkedin.com/jobs "[YOUR_KEY_SKILL] developer" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "technical consultant" [YOUR_DOMAIN] [YOUR_CITY]
+site:linkedin.com/jobs ("Research Communications" OR "Knowledge Management") Indonesia OR remote
+site:flexjobs.com "research communications" OR "content lead" food
+site:id.indeed.com "Communications Officer" (NGO OR research OR think tank)
+site:foodtank.com jobs OR careers
 ```
 
 ## Location Filter
 
-When evaluating results, verify the job location is within reasonable commute distance from your home. Define acceptable areas:
-- [YOUR_CITY] and surrounding areas
-- [ACCEPTABLE_AREA_1]
-- [ACCEPTABLE_AREA_2]
-- [BORDERLINE_AREA] (borderline - ~X min by transit)
-- [TOO_FAR_AREA] (too far)
+Based in Bandung; open to remote and to relocation, including abroad.
+- **Ideal:** Bandung; fully remote
+- **Acceptable:** Jakarta and elsewhere in Indonesia (relocation OK); hybrid with occasional travel
+- **Acceptable with check:** abroad (relocation OK) - run the Eligibility Gate; candidate is an Indonesian citizen and needs visa sponsorship
+- **Too far:** none by location alone
+
+**Language note:** queries are in English and Indonesian. Arabic is listed in the profile but its level is not yet confirmed, so no Arabic queries are generated yet.
 
 ## Language Filter
 

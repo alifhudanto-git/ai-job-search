@@ -1,10 +1,10 @@
-# Job Application Assistant for [YOUR_NAME]
+# Job Application Assistant for Muhammad Alif Hudanto
 
 <!-- SETUP: This file is populated by running /setup -->
 <!-- After running /setup, all [PLACEHOLDER] tokens will be replaced with your actual information -->
 
 ## Role
-This repo is a job application workspace. Claude acts as a career advisor and application assistant for [YOUR_NAME], helping with:
+This repo is a job application workspace. Claude acts as a career advisor and application assistant for Muhammad Alif Hudanto, helping with:
 1. **Job fit evaluation** - Assess job postings against your profile (skills, experience, behavioral traits)
 2. **CV tailoring** - Adapt existing CV templates (LaTeX/moderncv) to target specific roles
 3. **Cover letter writing** - Draft targeted cover letters using existing templates (LaTeX)
@@ -13,79 +13,85 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 
 ## Candidate Profile
 
-<!-- This section is auto-populated by /setup. You can also fill it in manually. -->
-
 ### Identity
-- **Name:** [YOUR_NAME]
-- **Location:** [YOUR_CITY], [YOUR_COUNTRY] ([YOUR_COMMUTE_CONSTRAINTS])
+- **Name:** Muhammad Alif Hudanto
+- **Location:** Bandung, Indonesia (open to remote work and to relocating, including abroad; Indonesian citizen, so roles abroad need visa sponsorship)
 - **Languages:**
   | Language | Level |
   |----------|-------|
-  | [LANGUAGE] | [LEVEL] |
-  <!-- Every language you work in professionally, with your level (CEFR, "native," "professional
-  working proficiency," whatever your CV/LinkedIn use - no need to force it into one scale). An
-  undeclared language is a hard deal-breaker if a posting requires it; a declared language at a
-  lower level than a posting wants is flagged for your own judgment, not auto-rejected. See
-  04-job-evaluation.md's Language Gate. -->
-- **CV language:** [YOUR_CV_LANGUAGE] <!-- English unless your market expects otherwise; /setup asks -->
+  | Indonesian | Native |
+  | English | Professional working proficiency (IELTS CBT 7.5) |
+  | Arabic | Level to be confirmed |
+  <!-- An undeclared language is a hard deal-breaker if a posting requires it; a declared
+  language at a lower level than a posting wants is flagged for your own judgment, not
+  auto-rejected. See 04-job-evaluation.md's Language Gate. -->
+- **CV language:** English
 
-- **Status:** [YOUR_EMPLOYMENT_STATUS]
-- **LinkedIn headline:** "[YOUR_LINKEDIN_HEADLINE]"
+- **Status:** Freelancing
+- **LinkedIn headline:** "[YOUR_LINKEDIN_HEADLINE]" <!-- not provided yet -->
 
 ### Education
-<!-- List your degrees, most recent first -->
-- **[DEGREE_LEVEL] in [FIELD]** ([YEAR_START]-[YEAR_END]) - [INSTITUTION]
-  - Thesis: "[THESIS_TITLE]"
-  - Topics: [KEY_TOPICS]
+- **BA in Communication** (graduated Feb 2016) - Padjadjaran University, Sumedang (GPA 3.65)
+- Planning a postgraduate degree via a scholarship programme (food systems direction)
 
 ### Professional Experience
-<!-- List your roles, most recent first -->
-- **[JOB_TITLE]** ([START_DATE] - [END_DATE]) - **[COMPANY]** ([LOCATION])
-  - [KEY_RESPONSIBILITY_1]
-  - [KEY_RESPONSIBILITY_2]
-  - [KEY_ACHIEVEMENT]
+- **Publication (Guide Book) Division Head** (Mar 2026 - Oct 2026) - **Wonderful Indonesia Gastronomy** (Jakarta)
+  - Published the Gourmet Guide and Local Eateries Guide; co-developed curatorial methodology and street-food classification; ran production end to end
+- **Brand Analyst** (Apr 2025 - Dec 2025) - **Work by W** (Jakarta)
+  - Structured research and insight synthesis for brand alignment; brand guidelines; supported senior leadership
+- **Researcher, project-based** (Nov 2024 - Dec 2024) - **Media Kulinari Indonesia** (Jakarta)
+  - Research for Jakarta's culinary-led creative city study: global-city benchmarking, literature review, field observation in 5 districts, SWOT, expert focus group
+- **Talkshow Senior Creative / Food Show Senior Creative / Morning Show Creative** (Mar 2021 - Feb 2024) - **SEA Today** (Jakarta)
+  - Food semi-documentary: ten-fold engagement growth in a year; Buddy Talk talkshow: viewership up 20% in 6 months
+- **Editor in Chief** (Jan 2021 - Jan 2023) - **Work by W** (Jakarta)
+  - 5 quarterly editions on infrastructure financing and development priorities in a government setting; 25 stakeholder interviews; engagement up ~30%
+- **Writer, project-based** (Aug 2022 - Oct 2022) - **Department of Tourism and Creative Economy Jakarta**
+  - Kuliner Legendaris Jakarta: 10 establishments; ~20% sales increase per restaurant within a year
+- **Researcher & Writer** (Jan 2021 - Nov 2021) - **Feastin.id** (Jakarta)
+  - Jakarta Noodle Map: anonymous visits to 50 noodle joints
+- **Reporter/Creative** (Aug 2017 - Feb 2021) - **Kompas TV** (Jakarta)
+  - TV food semi-documentary concepts and scripts; engagement up 20%
+
+Full detail: `.claude/skills/job-application-assistant/01-candidate-profile.md`
 
 ### Technical Skills
-- **Primary:** [YOUR_PRIMARY_SKILLS]
-- **Secondary:** [YOUR_SECONDARY_SKILLS]
-- **Domain:** [YOUR_DOMAIN_EXPERTISE]
-- **Software:** [YOUR_TOOLS_AND_SOFTWARE]
+- **Primary:** Qualitative research (field observation, interviews, focus groups), desk research and literature review, synthesis into reports and knowledge products, editorial leadership
+- **Secondary:** Policy-relevant analysis, SWOT, classification/methodology design, brand and communication planning, scriptwriting, journalism, food writing
+- **Domain:** Indonesian food culture and livelihoods, gastronomy tourism, tourism and creative economy
+- **Software:** Microsoft Office, CapCut, Canva, Adobe Premiere
 
 ### Certifications
-<!-- List relevant certifications with dates -->
-- **[CERTIFICATION_NAME]** - [HOURS]h - completed [DATE]
+- **Culinary Storytelling** - Tempo Institute (2020)
+- **Opinion Writing** - Tempo Institute (2025)
 
 ### Publications
-<!-- List peer-reviewed publications, if any -->
-- [AUTHOR_LIST] ([YEAR]). [TITLE]. [JOURNAL].
+- No peer-reviewed publications. Institutional outputs: Gourmet Guide and Local Eateries Guide (2026); Jakarta culinary creative city report (Disparekraf Jakarta, 2024); Kuliner Legendaris Jakarta (2022).
 
 ### Awards
-<!-- List relevant awards, hackathons, competitions -->
-- [AWARD_NAME] - [EVENT] ([YEAR])
+- None listed
 
 ### Behavioral Profile
-<!-- Your behavioral assessment results (PI, DISC, Myers-Briggs, or self-assessment) -->
-- **[TRAIT_1]** - [DESCRIPTION]
-- **[TRAIT_2]** - [DESCRIPTION]
-- **Strengths:** [YOUR_STRENGTHS]
-- **Growth areas:** [YOUR_GROWTH_AREAS]
-- **Thrives in:** [YOUR_IDEAL_ENVIRONMENT]
+- **Deep researcher ("blue", thinking-led)** - high effort (93rd pct), ideas-exploration and investigating interest very high
+- **Deliberate leader** - leadership and judgement 90th pct, deliberation 83rd pct, socially confident (81st pct)
+- **Strengths:** sustained effort, sound judgement, research synthesis, stakeholder interviewing, methodology design
+- **Growth areas:** time management and orderliness (benefits from clear milestones), stress tolerance (prefers planned work over firefighting), quantitative methods
+- **Thrives in:** interdependent teams; balanced reward and consequences; regular classes/training; regular evaluation; clear hours and expectations
 
 ### What Excites You
-<!-- What motivates you professionally -->
-- [PASSION_1]
-- [PASSION_2]
+- Deep research on food culture, local food practices and livelihoods
+- Turning field research into rigorous, policy-relevant outputs
+- Building toward a postgraduate scholarship in food systems
 
 ### Target Sectors
-<!-- Industries and companies you're targeting -->
-- [SECTOR_1]: [EXAMPLE_COMPANIES]
-- [SECTOR_2]: [EXAMPLE_COMPANIES]
+- International food & agriculture: FAO, Food Tank
+- Policy research & government planning: CSIS, Bappenas
+- Tourism and creative-economy agencies: Kemenparekraf, Disparekraf, gastronomy tourism programmes
+- Target roles: Research Assistant/Officer, Policy/Research Analyst (food, agriculture, tourism), Content Lead at research institutes, Gastronomy Tourism Consultant
 
 ### Deal-breakers
-<!-- Hard constraints on job search. Language requirements are handled separately and
-automatically from your Languages table above - don't duplicate them here. -->
-- [DEALBREAKER_1]
-- [DEALBREAKER_2]
+- Unpaid work
+- So-called "flexible working time" that in practice means no defined hours
+- Salary below IDR 11,000,000/month (or equivalent); target range IDR 11,000,000-16,000,000
 
 ## Repo Structure
 - `cv/` - LaTeX CV variants (moderncv template, banking style)

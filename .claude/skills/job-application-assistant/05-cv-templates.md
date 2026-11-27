@@ -66,7 +66,7 @@ A compile that stops on ``! LaTeX Error: File `<file>' not found`` (a `.sty` or 
     linkcolor=blue,
     filecolor=magenta,
     urlcolor=blue,
-    pdftitle={[YOUR_NAME] - CV},
+    pdftitle={Muhammad Alif Hudanto - CV},
     % Keep pdfpagemode=UseNone: this block runs after moderncv's own
     % \AtEndPreamble (moderncv.cls sets pdfpagemode there), so a FullScreen
     % value here would win and open every CV in fullscreen presentation mode.
@@ -76,13 +76,13 @@ A compile that stops on ``! LaTeX Error: File `<file>' not found`` (a `.sty` or 
 \usepackage{import}
 
 % Personal data
-\name{[FIRST_NAME]}{[LAST_NAME]}
+\name{Muhammad Alif}{Hudanto}
 % If you have no address to list, DELETE this whole line. \address{}{}{} fails
 % with "There's no line here to end" on every moderncv version.
-\address{[YOUR_ADDRESS]}{}{}
-\phone[mobile]{[YOUR_PHONE]}
-\email{[YOUR_EMAIL]}
-\extrainfo{\href{[YOUR_LINKEDIN_URL]}{LinkedIn}, \href{[YOUR_GITHUB_URL]}{GitHub}}
+\address{Bandung, Indonesia}{}{}
+\phone[mobile]{+62 857 0320 1229}
+\email{alif.hudanto@gmail.com}
+\extrainfo{\href{https://www.linkedin.com/in/alifhudanto}{linkedin.com/in/alifhudanto}}
 
 \begin{document}
 \makecvtitle
@@ -144,11 +144,17 @@ When the role sits outside your home domain, **lead with the domain-transfer arg
 **Create 2-3 profile statement templates for your main role types:**
 
 <!-- SETUP: These are populated based on your background -->
-**For [YOUR_PRIMARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_1]
+**For Research Assistant / Research Officer roles (food systems, food culture):**
+> Researcher with nearly ten years in Indonesian food culture, combining project-based field research with editorial leadership. Has run field observations, stakeholder interviews and focus group discussions for Jakarta's culinary creative-city study, and designed the classification methodology behind two national gastronomy guide books. Skilled at turning qualitative findings into structured outputs for institutional audiences, and now building methodological rigour in applied food systems research.
 
-**For [YOUR_SECONDARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_2]
+**For Policy Analyst / Research Analyst roles (food, agriculture, tourism):**
+> Analyst with experience translating research into policy-relevant narratives for government audiences. As Editor in Chief of an internal knowledge publication in a government setting, synthesized desk research and 25 stakeholder interviews on infrastructure financing and development priorities; later assessed gastronomy-tourism potential across Jakarta districts with SWOT analysis and expert focus groups. Brings deep knowledge of Indonesian food and tourism ecosystems.
+
+**For Content Lead / Research Communications roles at research institutes:**
+> Editor and content lead who makes research readable. Led five editions of a policy-focused quarterly, directed TV food documentaries that grew viewer engagement ten-fold, and produced two national gastronomy guide books end to end. Combines research literacy with scriptwriting, editorial frameworks and multi-platform content.
+
+**For Gastronomy Tourism Consultant roles:**
+> Gastronomy tourism specialist with field and publication experience across Jakarta's culinary landscape. Contributed research to Jakarta's culinary-led creative city study (benchmarking global cities, SWOT by district, expert focus groups) and led curatorial methodology for the Wonderful Indonesia Gastronomy guide books. Connects food heritage, place and visitor experience.
 
 Statements labeled *[Used for: <company>_<role>]* were extracted from archived application drafts by `/setup` Path A. They are **phrasing references, never fact sources**: when drafting from one, every factual claim still comes from `01-candidate-profile.md` - a past tailored draft does not vouch for its own accuracy.
 
