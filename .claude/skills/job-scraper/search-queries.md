@@ -138,7 +138,7 @@ Based in Bandung; open to remote and to relocation, including abroad.
 - **Acceptable with check:** abroad (relocation OK) - run the Eligibility Gate; candidate is an Indonesian citizen and needs visa sponsorship
 - **Too far:** none by location alone
 
-**Language note:** queries are in English and Indonesian. Arabic is listed in the profile but its level is not yet confirmed, so no Arabic queries are generated yet.
+**Language note:** queries are in English and Indonesian, the languages of the target job markets. Arabic (intermediate) is declared, so postings requiring Arabic are not excluded; ones asking for fluent or native Arabic are flagged for the candidate to judge. No Arabic-language queries are run, since no target market posts in Arabic.
 
 ## Language Filter
 

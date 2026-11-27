@@ -11,6 +11,7 @@ framework_version: 1.1.1
 - **Email:** alif.hudanto@gmail.com
 - **LinkedIn:** https://www.linkedin.com/in/alifhudanto
 - **GitHub:** none
+- **LinkedIn headline:** "Food Culture Research & Journalism | Brand Analysis, Editorial Development & Gastronomy"
 - **Status:** Freelancing (since the Wonderful Indonesia Gastronomy project ended, Oct 2026)
 - **Constraints:** Based in Bandung. Open to remote work and to relocating, including abroad. Indonesian citizen, so roles abroad need a work visa or sponsorship (see Eligibility Gate in `04-job-evaluation.md`).
 
@@ -20,7 +21,7 @@ framework_version: 1.1.1
 |----------|-------|-------|
 | Indonesian | Native | |
 | English | Professional working proficiency | IELTS CBT 7.5 |
-| Arabic | Level to be confirmed | Ask the candidate before relying on Arabic for any posting |
+| Arabic | Intermediate | |
 
 ## Education
 

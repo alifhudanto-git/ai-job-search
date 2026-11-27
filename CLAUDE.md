@@ -21,14 +21,14 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
   |----------|-------|
   | Indonesian | Native |
   | English | Professional working proficiency (IELTS CBT 7.5) |
-  | Arabic | Level to be confirmed |
+  | Arabic | Intermediate |
   <!-- An undeclared language is a hard deal-breaker if a posting requires it; a declared
   language at a lower level than a posting wants is flagged for your own judgment, not
   auto-rejected. See 04-job-evaluation.md's Language Gate. -->
 - **CV language:** English
 
 - **Status:** Freelancing
-- **LinkedIn headline:** "[YOUR_LINKEDIN_HEADLINE]" <!-- not provided yet -->
+- **LinkedIn headline:** "Food Culture Research & Journalism | Brand Analysis, Editorial Development & Gastronomy"
 
 ### Education
 - **BA in Communication** (graduated Feb 2016) - Padjadjaran University, Sumedang (GPA 3.65)
