@@ -19,6 +19,12 @@ Primary:
 - **id.indeed.com** - Indeed Indonesia (no portal CLI yet; WebSearch fallback)
 - **flexjobs.com** - FlexJobs, remote roles (subscription site; WebSearch fallback)
 
+Regional (Priority 5):
+- **sg.jobstreet.com**, **my.jobstreet.com** - JobStreet Singapore and Malaysia
+- **seek.com.au** - SEEK Australia
+- **ethicaljobs.com.au** - Australian non-profit and research jobs
+- **mycareersfuture.gov.sg** - Singapore government job board (not machine-readable; check by hand)
+
 Secondary (target organisation career pages):
 - **fao.org/employment** / **jobs.fao.org** - FAO
 - **csis.or.id** - CSIS Indonesia
@@ -130,12 +136,48 @@ site:id.indeed.com "Communications Officer" (NGO OR research OR think tank)
 site:foodtank.com jobs OR careers
 ```
 
+### Priority 5: Regional Southeast Asia and Australia (remote-friendly or Indonesia-focused)
+
+Regional employers that hire Indonesians for their Indonesia knowledge, often remote from Indonesia, which avoids the work-visa barrier. Run with `/scrape regional`, or include with `/scrape broad`. Covers Singapore, Malaysia and Australia.
+
+**Eligibility first:** most Singapore, Malaysia and Australia roles are limited to citizens, permanent residents or people with existing work rights. Prefer postings that say "remote (Southeast Asia)", "based in Indonesia", "international applicants welcome" or "visa sponsorship". Postings limited to local citizens (e.g. ISIS Malaysia's "Malaysian citizens") fail the Eligibility Gate in `04-job-evaluation.md`.
+
+#### Plain terms (portal CLIs)
+
+```
+Communications Southeast Asia
+Communications Lead remote Asia
+Research Associate food systems Asia
+Program Officer Indonesia
+Content Lead food
+Knowledge Management Southeast Asia
+```
+
+#### WebSearch-only (`site:` fallback)
+
+```
+site:linkedin.com/jobs ("Communications" OR "Content") "Southeast Asia" (remote OR Indonesia) food OR agriculture
+site:linkedin.com/jobs "Research Associate" ("food systems" OR "food security") Singapore OR "Kuala Lumpur"
+site:growasia.org work-with-us
+site:eria.org recruitment OR vacancy
+site:iseas.edu.sg careers OR vacancy
+site:asean.org vacancy communications OR research
+site:careers.pageuppeople.com "Australia-Indonesia Centre"
+site:seek.com.au ("Indonesia" OR "Southeast Asia") communications OR research "visa sponsorship"
+site:ethicaljobs.com.au Indonesia OR "Southeast Asia" communications
+site:my.jobstreet.com OR site:sg.jobstreet.com "communications" food OR "research" Indonesia
+"FAO Regional Office for Asia and the Pacific" vacancy communications OR research Bangkok OR "home-based"
+```
+
+**Regional employers to check directly** (careers pages): Grow Asia (`growasia.org/work-with-us`), ERIA, ASEAN Secretariat, ISEAS-Yusof Ishak Institute, RSIS, Khazanah Research Institute (Malaysia), Monash University Indonesia / Australia-Indonesia Centre (`careers.pageuppeople.com/1071`), ANU Indonesia Project, FAO Regional Office for Asia and the Pacific, Food Tank (remote).
+
 ## Location Filter
 
 Based in Bandung; open to remote and to relocation, including abroad.
 - **Ideal:** Bandung; fully remote
 - **Acceptable:** Jakarta and elsewhere in Indonesia (relocation OK); hybrid with occasional travel
 - **Acceptable with check:** abroad (relocation OK) - run the Eligibility Gate; candidate is an Indonesian citizen and needs visa sponsorship
+- **Regional focus markets:** Singapore, Malaysia, Australia (see Priority 5). Remote-from-Indonesia roles at regional employers rank above on-site roles needing a work visa
 - **Too far:** none by location alone
 
 **Language note:** queries are in English and Indonesian, the languages of the target job markets. Arabic (intermediate) is declared, so postings requiring Arabic are not excluded; ones asking for fluent or native Arabic are flagged for the candidate to judge. No Arabic-language queries are run, since no target market posts in Arabic.
