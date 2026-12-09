@@ -58,7 +58,7 @@ Full detail: `.claude/skills/job-application-assistant/01-candidate-profile.md`
 - **Primary:** Qualitative research (field observation, interviews, focus groups), desk research and literature review, synthesis into reports and knowledge products, editorial leadership
 - **Secondary:** Policy-relevant analysis, SWOT, classification/methodology design, brand and communication planning, scriptwriting, journalism, food writing
 - **Domain:** Indonesian food culture and livelihoods, gastronomy tourism, tourism and creative economy
-- **Software:** Microsoft Office, CapCut, Canva, Adobe Premiere
+- **Software:** Microsoft Office, CapCut (video editing), Canva
 
 ### Certifications
 - **Culinary Storytelling** - Tempo Institute (2020)

@@ -122,7 +122,8 @@ Jakarta, Indonesia
 - Policy and infrastructure-financing communication within a government setting
 
 ### Software & Tools
-- Microsoft Office, CapCut, Canva, Adobe Premiere
+- Microsoft Office, CapCut (hands-on video editing), Canva
+- Adobe Premiere: not used for hands-on editing (confirmed by candidate, Dec 2026); do not claim it
 
 ### Gaps (relevant to target direction)
 - No quantitative/statistical analysis software listed (e.g. Stata, R, SPSS, NVivo)
