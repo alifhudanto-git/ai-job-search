@@ -35,6 +35,7 @@ framework_version: 1.1.1
 
 ### Publication (Guide Book) Division Head - Wonderful Indonesia Gastronomy (Mar 2026 - Oct 2026)
 Jakarta, Indonesia - project-based
+- Programme initiated by the Ministry of Tourism in collaboration with the Indonesia Gastronomy Network (per candidate's own application emails, Dec 2026)
 - Published 2 guide books: Gourmet Guide and Local Eateries Guide
 - Developed the curatorial methodology for both publications alongside the Project Director and Vice Project Director
 - Developed the methodology corridor defining Street Food and other dining-establishment classifications for the Local Eateries Guide
@@ -45,6 +46,7 @@ Jakarta, Indonesia
 - Conducted structured research and synthesized insights to support internal brand alignment and communication planning
 - Developed brand guidelines and supported implementation to keep messaging and identity consistent across materials
 - Assisted senior leadership in coordinating and executing brand-related initiatives
+- Worked for multiple clients, primarily Paragon Corp; contributed to umbrella message development and creative programme flow (per candidate's own application emails, Dec 2026)
 
 ### Researcher (Project-Based) - Media Kulinari Indonesia (Nov 2024 - Dec 2024)
 Jakarta, Indonesia
@@ -95,7 +97,9 @@ Jakarta, Indonesia
 - Developed content concepts for a TV food semi-documentary: scriptwriting, camera treatment, lighting mood, interview coordination; viewer engagement up 20%
 
 ## Independent Projects
-- **Freelance work (current)**: freelancing since Oct 2026; details to be added.
+- **Freelance work (current)**: freelancing since Oct 2026.
+- **Belitung gastronomy branding (2026)**: researcher and strategist for gastronomy branding development in Belitung, in coordination with Dharmawangsa Group (per candidate's own application emails, Dec 2026).
+- **Special TV programmes (Kompas TV / SEA Today, 2017-2024)**: across both broadcasters, concepted episodes for food shows, a talkshow, a regular morning show and special programmes for Polri, the G20 and the ASEAN Summit (per candidate's own application emails, Dec 2026; which broadcaster made each special programme is not recorded).
 
 ## Technical Skills
 
