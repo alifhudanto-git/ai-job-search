@@ -96,6 +96,16 @@ Jakarta, Indonesia
 Jakarta, Indonesia
 - Developed content concepts for a TV food semi-documentary: scriptwriting, camera treatment, lighting mood, interview coordination; viewer engagement up 20%
 
+### Intern - Pikiran Rakyat FM (dates, title and duties not yet recorded)
+Bandung, Indonesia (radio station of the Pikiran Rakyat media group)
+- Did on-air radio work during the internship (confirmed by candidate, Dec 2026). This is the candidate's only on-air experience; all later media roles were behind the scenes.
+
+## Portfolio
+- Existing portfolio PDF ("Portfolio Muhammad Alif Hudanto.pdf") covers behind-the-scenes work (writing, concepts, production); it has no on-camera or on-air voice samples (confirmed by candidate, Dec 2026).
+
+## Documents
+- Passport valid until about Dec 2029 (candidate said "valid for the next 3 years", Dec 2026).
+
 ## Independent Projects
 - **Freelance work (current)**: freelancing since Oct 2026.
 - **Belitung gastronomy branding (2026)**: researcher and strategist for gastronomy branding development in Belitung, in coordination with Dharmawangsa Group (per candidate's own application emails, Dec 2026).
