@@ -100,6 +100,11 @@ Jakarta, Indonesia
 Bandung, Indonesia (radio station of the Pikiran Rakyat media group)
 - Gave on-air reports from the field (confirmed by candidate, Dec 2026). This is the candidate's only on-air experience; all later media roles were behind the scenes.
 
+### Own Instagram food-culture videos (ongoing; start date not recorded)
+Instagram @alif_hudanto (watermark "ALIFHUDANTO")
+- Produces short vertical food-culture videos with his own English voice-over narration and English captions (confirmed by candidate, Dec 2026)
+- Example: "A Visit to Pamolahan Sangkuriang" (about 60 seconds), on Sundanese farmers Asep and Heli and traditional Sundanese food (sangu rembeuy, lalab, toasted coconut condiment); narrative framing "a cuisine built on restraint"
+
 ## Portfolio
 - Existing portfolio PDF ("Portfolio Muhammad Alif Hudanto.pdf") covers behind-the-scenes work (writing, concepts, production); it has no on-camera or on-air voice samples (confirmed by candidate, Dec 2026).
 
