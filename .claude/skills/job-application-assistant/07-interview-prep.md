@@ -37,12 +37,12 @@ Keep answers to 1-2 minutes. Be specific. End with what you learned or would do 
 **R:** 5 editions published; quality and readership engagement up ~30%.
 **Use for:** "Translating complex topics for non-experts", "Managing contributors/deadlines", "Policy analysis experience"
 
-### 4. Kuliner Legendaris Jakarta (interviews leading to impact)
+### 4. Kuliner Legendaris Jakarta (interviewing and storytelling; project is confidential, so describe it generically if asked)
 **S:** Jakarta's tourism department wanted to promote legendary local eateries.
 **T:** Research and write the stories of 10 renowned establishments.
 **A:** Interviewed owners, researched histories and signature dishes, wrote narratives for the guide.
-**R:** ~20% sales increase per restaurant within a year of the guide's launch.
-**Use for:** "Show impact of your work", "Interviewing skills", "Supporting local livelihoods"
+**R:** 10 establishment profiles written for the department (the guide has not been officially published; no sales-impact claim).
+**Use for:** "Interviewing skills", "Storytelling from field research"
 
 ### 5. SEA Today food semi-documentary (concept to audience growth)
 **S:** A TV food semi-documentary needed stronger content to grow its audience.

@@ -46,7 +46,7 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 - **Editor in Chief** (Jan 2021 - Jan 2023) - **Work by W** (Jakarta)
   - 5 quarterly editions on infrastructure financing and development priorities in a government setting; 25 stakeholder interviews; engagement up ~30%
 - **Writer, project-based** (Aug 2022 - Oct 2022) - **Department of Tourism and Creative Economy Jakarta**
-  - Kuliner Legendaris Jakarta: 10 establishments; ~20% sales increase per restaurant within a year
+  - Kuliner Legendaris Jakarta (confidential, unpublished): researched and interviewed 10 renowned culinary establishments
 - **Researcher & Writer** (Jan 2021 - Nov 2021) - **Feastin.id** (Jakarta)
   - Jakarta Noodle Map: anonymous visits to 50 noodle joints
 - **Reporter/Creative** (Aug 2017 - Feb 2021) - **Kompas TV** (Jakarta)

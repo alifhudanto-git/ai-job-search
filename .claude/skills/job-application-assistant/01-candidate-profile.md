@@ -85,8 +85,9 @@ Jakarta, Indonesia
 ### Writer (Project-Based) - Department of Tourism and Creative Economy Jakarta (Aug 2022 - Oct 2022)
 Jakarta, Indonesia
 - Researched and interviewed 10 renowned culinary establishments for the "Kuliner Legendaris Jakarta" guide book project
-- Wrote narratives on each restaurant's history and signature dishes; ~20% sales increase per restaurant within a year of the guide's launch
-- STATUS: the guide is confidential and has not been officially published (confirmed by candidate, Dec 2026). Do not use it as a writing sample. Open question: what 'launch' refers to for the ~20% sales figure, and whether the project may be named on a CV.
+- Wrote narratives on each restaurant's history and signature dishes
+- NO sales-impact claim: the candidate confirmed (Dec 2026) the guide was never launched and there is no sales-increase result. The '20% sales increase' line in the old resume PDF is wrong; never use it.
+- STATUS: the guide is confidential and has not been officially published (confirmed by candidate, Dec 2026). Do not use it as a writing sample. Open question: whether the project may be named on a CV.
 
 ### Researcher & Writer - Feastin.id (Jan 2021 - Nov 2021)
 Jakarta, Indonesia
