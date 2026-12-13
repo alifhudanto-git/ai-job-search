@@ -65,7 +65,7 @@ Full detail: `.claude/skills/job-application-assistant/01-candidate-profile.md`
 - **Opinion Writing** - Tempo Institute (2025)
 
 ### Publications
-- No peer-reviewed publications. Institutional outputs: Gourmet Guide and Local Eateries Guide (2026); Jakarta culinary creative city report (Disparekraf Jakarta, 2024); Kuliner Legendaris Jakarta (2022).
+- No peer-reviewed publications. Institutional outputs: Gourmet Guide and Local Eateries Guide (2026); Jakarta culinary creative city report (Disparekraf Jakarta, 2024). Kuliner Legendaris Jakarta (2022) is confidential and not officially published, so it is not a publication.
 
 ### Awards
 - None listed
